@@ -1,14 +1,6 @@
 build/
 .gradle/
-local.properties
-.idea/
-*.iml
 .kotlin/
-*.jks
 .DS_Store
-keystore.properties
-*.keystore
 
 node_modules/
-functions/.env*
-.firebase/
