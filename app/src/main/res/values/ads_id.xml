@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ID TEST của Google AdMob (giống ST002). TRƯỚC KHI PHÁT HÀNH phải thay bằng ID thật
+    tạo trong AdMob cho đúng package com.tqascend.sunnysillyworld.app. Không dùng lại ID của ST001/ST002.
+-->
+<resources>
+    <string name="app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+
+    <!-- Interstitial -->
+    <string name="inter_splash" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_all" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <!-- Native -->
+    <string name="native_all" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_intro" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_per" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <!-- Native collapsible theo từng màn -->
+    <string name="native_cl_home" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_cl_prank" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_cl_cake" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_cl_jump" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <!-- Reward (vào game Bắn bóng) -->
+    <string name="reward_all" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+
+    <!-- App open khi quay lại app -->
+    <string name="open_resume" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+</resources>

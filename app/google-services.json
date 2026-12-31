@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "142239519504",
+    "firebase_url": "https://sunny-silly-world-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sunny-silly-world",
+    "storage_bucket": "sunny-silly-world.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142239519504:android:70bd910eb8da2fefbf0b95",
+        "android_client_info": {
+          "package_name": "com.tqascend.sunnysillyworld.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "142239519504-0h9b6js0hrjubo4aamlf6eug68sr5aof.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tqascend.sunnysillyworld.app",
+            "certificate_hash": "6a802564d46cd864dc14aa84ed8da1817bcc5731"
+          }
+        },
+        {
+          "client_id": "142239519504-o432o7ji5d55dd0rvgdas88j05phornd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKVtTyN3cSaJqD6KmXeld3sUdazEAVlVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "142239519504-o432o7ji5d55dd0rvgdas88j05phornd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

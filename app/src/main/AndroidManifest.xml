@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <application
+        android:name=".FunPlayApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FunPlay">
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="@string/app_id" />
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION" android:value="true" />
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true" />
+        <activity
+            android:name=".ui.onboarding.splash.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.language.LanguageActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.onboarding.intro.IntroActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.onboarding.permission.PermissionActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.home.HomeActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.prank.PrankActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.shoot.ShootActivity" android:exported="false" android:screenOrientation="sensorLandscape" />
+        <activity android:name=".ui.cake.CakeActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.jump.JumpSelectActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.jump.JumpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.account.LoginActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.account.RegisterActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.account.ForgotPasswordActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.noads.NoAdsActivity" android:exported="false" />
+        <activity android:name=".ui.leaderboard.LeaderboardActivity" android:exported="false" />
+        <activity android:name=".ui.ads.FallbackVideoActivity" android:exported="false" android:screenOrientation="portrait" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+        <activity android:name=".ui.account.ProfileActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize" />
+        <receiver android:name=".util.ReminderReceiver" android:exported="false" />
+        <receiver android:name=".util.ReminderBootReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
